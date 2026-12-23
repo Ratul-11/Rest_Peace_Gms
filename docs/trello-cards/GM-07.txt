@@ -1,0 +1,11 @@
+﻿Card ID: GM-07
+Card Title: Identify Graves Requiring Maintenance
+Role: Graveyard Manager
+
+User Story:
+As a Graveyard Manager,
+I want to identify graves that require maintenance,
+So that necessary maintenance can be arranged on time.
+
+Acceptance Criteria:
+1. Graves requiring maintenance can be marked and viewed separately.

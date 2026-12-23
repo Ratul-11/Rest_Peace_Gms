@@ -1,0 +1,11 @@
+﻿Card ID: GM-06
+Card Title: View Allocated and Available Graves
+Role: Graveyard Manager
+
+User Story:
+As a Graveyard Manager,
+I want to view allocated and available graves,
+So that I can monitor grave availability and allocation.
+
+Acceptance Criteria:
+1. Allocated and available graves are displayed with accurate statuses.
