@@ -1,0 +1,11 @@
+﻿Card ID: GM-01
+Card Title: View All Grave Records
+Role: Graveyard Manager
+
+User Story:
+As a Graveyard Manager,
+I want to view all graves with their IDs, sections and current status,
+So that I can monitor the overall condition of the graveyard.
+
+Acceptance Criteria:
+1. All graves are displayed with their correct IDs, sections and statuses.

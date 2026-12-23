@@ -1,0 +1,11 @@
+﻿Card ID: GM-04
+Card Title: Update Grave Information
+Role: Graveyard Manager
+
+User Story:
+As a Graveyard Manager,
+I want to update existing grave information,
+So that the system reflects the actual physical condition and details of graves.
+
+Acceptance Criteria:
+1. Updated information is saved and displayed correctly.

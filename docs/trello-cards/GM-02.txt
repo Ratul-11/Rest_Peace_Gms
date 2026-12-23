@@ -1,0 +1,11 @@
+﻿Card ID: GM-02
+Card Title: Inspect Grave Conditions
+Role: Graveyard Manager
+
+User Story:
+As a Graveyard Manager,
+I want to inspect the physical condition of graves,
+So that I can identify damaged or neglected graves.
+
+Acceptance Criteria:
+1. The manager can record inspection results and update grave conditions.

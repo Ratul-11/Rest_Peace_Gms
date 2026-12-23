@@ -1,0 +1,11 @@
+﻿Card ID: GM-09
+Card Title: Update Maintenance Status
+Role: Graveyard Manager
+
+User Story:
+As a Graveyard Manager,
+I want to update maintenance status,
+So that I can monitor whether maintenance work is pending, ongoing or completed.
+
+Acceptance Criteria:
+1. The manager can update maintenance status to Pending, Ongoing or Completed.

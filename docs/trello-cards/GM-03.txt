@@ -1,0 +1,11 @@
+﻿Card ID: GM-03
+Card Title: Add New Graves
+Role: Graveyard Manager
+
+User Story:
+As a Graveyard Manager,
+I want to add new graves to the system,
+So that newly constructed graves can be recorded and managed.
+
+Acceptance Criteria:
+1. New graves are saved with unique Grave IDs, section and location details.

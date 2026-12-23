@@ -1,0 +1,11 @@
+﻿Card ID: GM-08
+Card Title: Create Maintenance Records
+Role: Graveyard Manager
+
+User Story:
+As a Graveyard Manager,
+I want to create maintenance records for damaged graves,
+So that I can track maintenance requirements and progress.
+
+Acceptance Criteria:
+1. Maintenance records include Grave ID, issue description, date and status.

@@ -1,0 +1,11 @@
+﻿Card ID: GM-05
+Card Title: Remove or Deactivate Graves
+Role: Graveyard Manager
+
+User Story:
+As a Graveyard Manager,
+I want to remove or deactivate graves from the system,
+So that graves that no longer exist or are unusable are not shown as available.
+
+Acceptance Criteria:
+1. The manager can deactivate graves while historical burial records remain preserved.
