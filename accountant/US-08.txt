@@ -1,0 +1,14 @@
+Card ID: US-08
+
+Role: Accountant
+
+Task: Correct or Adjust Payment Records
+
+Description:
+As an Accountant, I want to correct or adjust an incorrect payment entry so that the financial records remain accurate.
+
+Acceptance Criteria:
+1. Incorrect payment records can be identified.
+2. Payment details can be corrected.
+3. Adjusted payment information is saved successfully.
+4. All changes are recorded in the system.

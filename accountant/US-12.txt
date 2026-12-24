@@ -1,0 +1,12 @@
+**Card ID:** US-12  
+**Role:** Accountant  
+**Task:** View Payment History
+
+**Description:**  
+As an Accountant, I want to view payment history so that I can review previous transactions.
+
+**Acceptance Criteria:**
+1. The accountant can view previous payment records.
+2. Each record displays the payment date and amount.
+3. Payment status is displayed.
+4. The accountant can search payment history.

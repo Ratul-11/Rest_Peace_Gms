@@ -1,0 +1,14 @@
+Card ID: US-07
+
+Role: Accountant
+
+Task: Update Burial, Renewal and Maintenance Fee Rates
+
+Description:
+As an Accountant, I want to update burial, renewal and maintenance fee rates so that the charges remain accurate and up to date.
+
+Acceptance Criteria:
+1. Burial fee rates can be updated.
+2. Renewal fee rates can be updated.
+3. Maintenance fee rates can be updated.
+4. Updated charges are saved successfully.

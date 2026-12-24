@@ -1,0 +1,14 @@
+Card ID: US-05
+
+Role: Accountant
+
+Task: View Pending and Unpaid Fees
+
+Description:
+As an Accountant, I want to view pending and unpaid fees so that I can follow up on outstanding payments.
+
+Acceptance Criteria:
+1. All pending payments are displayed.
+2. Unpaid fees are listed.
+3. Due amounts are clearly displayed.
+4. Payment status is updated after payment.

@@ -1,0 +1,12 @@
+**Card ID:** US-11  
+**Role:** Accountant  
+**Task:** Export Financial Reports
+
+**Description:**  
+As an Accountant, I want to export financial reports so that I can save and share financial information.
+
+**Acceptance Criteria:**
+1. The accountant can export financial reports.
+2. Reports can be saved in a supported file format.
+3. Exported reports contain accurate financial information.
+4. The exported file can be opened and viewed.
