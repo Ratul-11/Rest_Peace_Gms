@@ -1,0 +1,14 @@
+Card ID: US-09
+
+Role: Accountant
+
+Task: Generate Daily and Monthly Revenue Reports
+
+Description:
+As an Accountant, I want to generate daily and monthly revenue reports so that I can review the income of the cemetery.
+
+Acceptance Criteria:
+1. Daily revenue reports can be generated.
+2. Monthly revenue reports can be generated.
+3. Revenue reports display total income.
+4. Reports can be viewed for selected periods.

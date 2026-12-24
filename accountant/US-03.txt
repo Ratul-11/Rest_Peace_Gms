@@ -1,0 +1,14 @@
+Card ID: US-03
+
+Role: Accountant
+
+Task: Record Cash Payments
+
+Description:
+As an Accountant, I want to record cash payments for burial and maintenance requests so that all cash transactions are properly documented.
+
+Acceptance Criteria:
+1. Cash payment details can be entered.
+2. Burial and maintenance payment information is recorded.
+3. Payment details are saved successfully.
+4. Payment records are updated.

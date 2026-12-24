@@ -1,0 +1,14 @@
+Card ID: US-10
+
+Role: Accountant
+
+Task: Search Payment Records
+
+Description:
+As an Accountant, I want to search payment records by customer name, payment ID or date so that I can find specific transactions quickly.
+
+Acceptance Criteria:
+1. Payment records can be searched by customer name.
+2. Payment records can be searched by payment ID.
+3. Payment records can be filtered by date.
+4. Relevant search results are displayed.

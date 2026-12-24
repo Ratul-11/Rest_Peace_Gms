@@ -1,0 +1,12 @@
+Card ID: US-01
+
+Role: Accountant
+
+Task: Login using username and password
+
+Description:
+As an Accountant, I want to log in using my username and password so that I can securely access the system.
+
+Acceptance Criteria:
+1. Accountant login is verified.
+2. The accountant dashboard is displayed.

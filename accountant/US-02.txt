@@ -1,0 +1,14 @@
+Card ID: US-02
+
+Role: Accountant
+
+Task: View All Payment Records
+
+Description:
+As an Accountant, I want to view all payment records so that I can monitor all received payments.
+
+Acceptance Criteria:
+1. Payment records are displayed.
+2. Payment date is visible.
+3. Payment amount is visible.
+4. Payer information is displayed.

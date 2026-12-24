@@ -1,0 +1,14 @@
+Card ID: US-06
+
+Role: Accountant
+
+Task: Record Grave Renewal Fees
+
+Description:
+As an Accountant, I want to record grave renewal fees so that renewal payments are properly documented.
+
+Acceptance Criteria:
+1. Grave renewal fee details can be entered.
+2. Customer and grave information are recorded.
+3. Renewal payment details are saved successfully.
+4. The grave renewal payment status is updated.

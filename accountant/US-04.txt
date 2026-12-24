@@ -1,0 +1,14 @@
+Card ID: US-04
+
+Role: Accountant
+
+Task: Generate Payment Receipt
+
+Description:
+As an Accountant, I want to generate a receipt for each payment so that customers have proof of payment.
+
+Acceptance Criteria:
+1. A receipt is generated for each payment.
+2. Each receipt has a unique receipt number.
+3. Payment amount and date are displayed.
+4. The receipt can be viewed and printed.
